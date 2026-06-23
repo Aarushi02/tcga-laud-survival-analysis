@@ -60,7 +60,7 @@ The analysis quantifies how AJCC pathologic stage, sex, age, and race affect ove
 ```
 tcga-luad-survival-analysis/
 │
-├── tcga_survival_improved.ipynb   # Main analysis notebook (R kernel)
+├── tcga_survival.ipynb   # Main analysis notebook (R kernel)
 ├── README.md                      # This file
 │
 └── outputs/                       # Generated after running the notebook
